@@ -1,6 +1,6 @@
 # jpa01-Yinwu-Jinliu
 
-Deployed at: http://jpa01-yinwu-jinliu.dokku-01.cs.ucsb.edu/
+Deployed at: https://jpa01-yinwu-jinliu.dokku-01.cs.ucsb.edu/
 
 
 # About this repo
